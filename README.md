@@ -16,6 +16,8 @@ A list of plugins built for Re:Earth Visualizer, including both plugins official
 | --- | --- | --- | 
 | [cms-data-visualizer-plugin](https://github.com/reearth-plugins/cms-data-visualizer-plugin) | Visualize CMS data on 3D maps with customizable markers and information displays. | Official |
 | [cms-csv-importer](https://github.com/reearth-plugins/cms-csv-importer) | An importer that allows you to import data in CSV format into a CMS model from the Visualizer editor. | Official |
+| [legend-panel-plugin](https://github.com/reearth-plugins/legend-panel-plugin) | A highly customizable legend panel plugin for Re:Earth Visualizer that helps you create beautiful, informative map legends. Built with React, TypeScript, and Tailwind CSS. | Official |
+| [navigation-panel-plugin](https://github.com/reearth-plugins/navigation-panel-plugin) | A sleek, intuitive navigation control panel for Re:Earth Visualizer that provides smooth camera movement and zoom controls with visual feedback. | Official |
 | Your plugin here | | Community |
 
 
